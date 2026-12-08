@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Veda G M 
 
-<!--
-**VedaGM01/VedaGM01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Science and Engineering Student
+💻 Interested in Software Development, Artificial Intelligence and Machine Learning.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning Python, Java and Data Structures & Algorithms.
+- 💡 Interested in AI/ML, Web Development and Data Analytics.
+- 🔭 Working on academic and real-world projects.
+- 🎯 Aspiring Software Engineer.
+- 📚 Always learning and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Technical Skills
+- Languages: Python, Java, 
+- Web Technologies: HTML, CSS, JavaScript
+- Database: MySQL
+- Tools: Git, GitHub, VS Code, Jupyter Notebook
+  
+📬 Reach Out to Me
+ gmveda8@gmail.com
